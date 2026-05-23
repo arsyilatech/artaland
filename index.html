@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ARTA LAND - Portal Properti Terpercaya</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome untuk Icon hiasan -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- NAVIGASI UTAMA -->
+    <header class="navbar">
+        <div class="logo">
+            <span class="text-white">ARTA</span><span class="text-maroon">LAND</span>
+        </div>
+        
+        <div class="menu-toggle" id="mobile-menu">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+
+        <nav class="nav-menu">
+            <!-- Atribut data-target digunakan sebagai ID halaman yang akan dibuka -->
+            <a href="#" class="nav-link active" data-target="beranda">Beranda</a>
+            <a href="#" class="nav-link" data-target="dijual">Dijual</a>
+            <a href="#" class="nav-link" data-target="disewa">Disewa</a>
+            <a href="#" class="nav-link" data-target="baru">Properti Baru</a>
+            <a href="#" class="nav-link" data-target="agen">Cari Agen</a>
+            <a href="#" class="nav-link btn-iklan" data-target="titip">Titip Jual</a>
+        </nav>
+    </header>
+
+    <!-- KONTEN UTAMA WEBSITE -->
+    <main class="content-wrapper">
+
+        <!-- 1. HALAMAN BERANDA -->
+        <section id="beranda" class="page-section active">
+            <div class="hero">
+                <div class="hero-content">
+                    <h1>Hunian Eksklusif untuk Masa Depan Anda</h1>
+                    <p>Temukan ratusan aset properti terbaik dengan aman bersama ARTA LAND.</p>
+                    <div class="search-container">
+                        <div class="search-box">
+                            <input type="text" placeholder="Masukkan kota, komplek, atau nama agen...">
+                            <button class="btn-search">Cari Sekarang</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="section-container">
+                <div class="section-title">
+                    <h2>Rekomendasi <span class="text-maroon">Utama</span></h2>
+                    <p>Pilihan properti paling banyak diminati bulan ini.</p>
+                </div>
+                <div class="property-grid" id="beranda-grid">
+                    <!-- Properti akan muncul di sini (Struktur Card sama seperti menu Dijual) -->
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. HALAMAN DIJUAL -->
+        <section id="dijual" class="page-section">
+            <div class="section-container">
+                <div class="section-title">
+                    <h2>Katalog Properti <span class="text-maroon">Dijual</span></h2>
+                    <p>Hak milik penuh, legalitas aman, siap huni.</p>
+                </div>
+                <div class="property-grid">
+                    <div class="property-card">
+                        <div class="badge-status">DIJUAL</div>
+                        <div class="property-img" style="background-image: url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=500&q=80');"></div>
+                        <div class="property-details">
+                            <h3>Cluster Maroon Residence</h3>
+                            <p class="price">Rp 850.000.000</p>
+                            <p class="location"><i class="fa-solid fa-location-dot"></i> Cibubur, Jakarta Timur</p>
+                            <div class="specs">
+                                <span><i class="fa-solid fa-bed"></i> 3 KT</span>
+                                <span><i class="fa-solid fa-bath"></i> 2 KM</span>
+                                <span><i class="fa-solid fa-ruler-combined"></i> 120 m²</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="property-card">
+                        <div class="badge-status">DIJUAL</div>
+                        <div class="property-img" style="background-image: url('https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=500&q=80');"></div>
+                        <div class="property-details">
+                            <h3>Modern Minimalist Villa</h3>
+                            <p class="price">Rp 2.400.000.000</p>
+                            <p class="location"><i class="fa-solid fa-location-dot"></i> Batu, Malang</p>
+                            <div class="specs">
+                                <span><i class="fa-solid fa-bed"></i> 4 KT</span>
+                                <span><i class="fa-solid fa-bath"></i> 4 KM</span>
+                                <span><i class="fa-solid fa-ruler-combined"></i> 250 m²</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. HALAMAN DISEWA -->
+        <section id="disewa" class="page-section">
+            <div class="section-container">
+                <div class="section-title">
+                    <h2>Katalog Properti <span class="text-maroon">Disewa</span></h2>
+                    <p>Sewa bulanan atau tahunan dengan fasilitas lengkap.</p>
+                </div>
+                <div class="property-grid">
+                    <div class="property-card">
+                        <div class="badge-status">DISEWA</div>
+                        <div class="property-img" style="background-image: url('https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=500&q=80');"></div>
+                        <div class="property-details">
+                            <h3>Apartemen Arta Heights</h3>
+                            <p class="price">Rp 5.500.000 / bln</p>
+                            <p class="location"><i class="fa-solid fa-location-dot"></i> BSD City, Tangerang</p>
+                            <div class="specs">
+                                <span><i class="fa-solid fa-bed"></i> 1 KT</span>
+                                <span><i class="fa-solid fa-bath"></i> 1 KM</span>
+                                <span><i class="fa-solid fa-ruler-combined"></i> 45 m²</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. HALAMAN PROPERTI BARU -->
+        <section id="baru" class="page-section">
+            <div class="section-container">
+                <div class="section-title">
+                    <h2>Proyek Properti <span class="text-maroon">Terbaru (Indent)</span></h2>
+                    <p>Dapatkan harga perdana langsung dari developer mitra resmi kami.</p>
+                </div>
+                <div class="property-grid">
+                    <div class="property-card">
+                        <div class="badge-status">PROYEK BARU</div>
+                        <div class="property-img" style="background-image: url('https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=500&q=80');"></div>
+                        <div class="property-details">
+                            <h3>Eco Green Townhouse</h3>
+                            <p class="price">Mulai Rp 1.100.000.000</p>
+                            <p class="location"><i class="fa-solid fa-location-dot"></i> Sleman, Yogyakarta</p>
+                            <div class="specs">
+                                <span>Promo Free BPHTB & AJB</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. HALAMAN CARI AGEN -->
+        <section id="agen" class="page-section">
+            <div class="section-container">
+                <div class="section-title">
+                    <h2>Agen Profesional <span class="text-maroon">Kami</span></h2>
+                    <p>Siap membantu proses transaksi Anda sampai serah terima kunci.</p>
+                </div>
+                <div class="agent-grid">
+                    <div class="agent-card">
+                        <div class="agent-avatar"><i class="fa-solid fa-user-tie"></i></div>
+                        <h3>Hendra Wijaya</h3>
+                        <p class="agent-spec">Spesialis Rumah Mewah Jakarta</p>
+                        <a href="https://wa.me/6281234567890" target="_blank" class="btn-contact"><i class="fa-brands fa-whatsapp"></i> Hubungi Agen</a>
+                    </div>
+                    <div class="agent-card">
+                        <div class="agent-avatar"><i class="fa-solid fa-user-tie"></i></div>
+                        <h3>Siti Rahma</h3>
+                        <p class="agent-spec">Spesialis Apartemen & Sewa BSD</p>
+                        <a href="https://wa.me/6281234567890" target="_blank" class="btn-contact"><i class="fa-brands fa-whatsapp"></i> Hubungi Agen</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. HALAMAN TITIP JUAL -->
+        <section id="titip" class="page-section">
+            <div class="section-container form-section">
+                <div class="section-title">
+                    <h2>Titip Jual / Sewa <span class="text-maroon">Properti</span></h2>
+                    <p>Iklankan properti Anda di sini agar cepat terjual ke ribuan pengunjung harian.</p>
+                </div>
+                <form class="property-form" onsubmit="event.preventDefault(); alert('Terima kasih! Data properti Anda telah kami terima.');">
+                    <div class="form-group">
+                        <label>Nama Pemilik</label>
+                        <input type="text" required placeholder="Nama lengkap Anda">
+                    </div>
+                    <div class="form-group">
+                        <label>Nomor WhatsApp</label>
+                        <input type="tel" required placeholder="Contoh: 081234567xx">
+                    </div>
+                    <div class="form-group">
+                        <label>Tipe Aksi</label>
+                        <select>
+                            <option>Saya ingin Menjual Properti</option>
+                            <option>Saya ingin Menyewakan Properti</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Deskripsi Singkat & Harga</label>
+                        <textarea rows="4" placeholder="Sebutkan tipe properti, luas, lokasi, dan harga penawaran Anda..."></textarea>
+                    </div>
+                    <button type="submit" class="btn-submit">Kirim Data Properti</button>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-box text-about">
+                <h3>ARTA LAND</h3>
+                <p>Platform properti modern dengan komitmen transparansi penuh dan kemudahan transaksi digital.</p>
+            </div>
+            <div class="footer-box">
+                <h4>Navigasi</h4>
+                <p>Klik menu di bagian atas layar untuk menjelajahi seluruh layanan katalog kami secara langsung.</p>
+            </div>
+            <div class="footer-box">
+                <h4>Kantor Pusat</h4>
+                <p><i class="fa-solid fa-envelope"></i> admin@artaland.com</p>
+                <p><i class="fa-solid fa-phone"></i> +62 21-555-900</p>
+                <p><i class="fa-solid fa-building"></i> Gedung Arta Kav. 12, Jakarta</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 ARTA LAND. Semua Konten Menu Terbuka & Dapat Diakses.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

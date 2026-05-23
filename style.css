@@ -1,0 +1,409 @@
+/* --- ROOT WARNA SESUAI KRITERIA --- */
+:root {
+    --maroon: #800020;
+    --black: #111111;
+    --dark-grey: #1f1f1f;
+    --white: #ffffff;
+    --light-grey: #f5f6f7;
+    --border-color: #dddddd;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+body {
+    background-color: var(--light-grey);
+    color: var(--black);
+}
+
+/* --- UTILITAS GLOBAL --- */
+.text-maroon { color: var(--maroon); }
+.text-white { color: var(--white); }
+
+/* --- SPA SYSTEM: SEMBUNYIKAN HALAMAN --- */
+.page-section {
+    display: none; /* Menyembunyikan halaman secara default */
+    animation: fadeIn 0.4s ease-in-out;
+}
+
+.page-section.active {
+    display: block; /* Hanya memunculkan halaman yang aktif */
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* --- NAVBAR STYLES --- */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--black);
+    padding: 18px 8%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.nav-menu {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.nav-menu a {
+    color: #b3b3b3;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 500;
+    padding: 6px 0;
+    transition: 0.2s;
+    border-bottom: 2px solid transparent;
+}
+
+.nav-menu a:hover, .nav-menu a.active {
+    color: var(--white);
+    border-bottom: 2px solid var(--maroon);
+}
+
+.btn-iklan {
+    border: 2px solid var(--maroon) !important;
+    padding: 8px 18px !important;
+    border-radius: 4px;
+    color: var(--white) !important;
+}
+
+.btn-iklan:hover, .btn-iklan.active {
+    background-color: var(--maroon);
+}
+
+/* Hamburger Mobile */
+.menu-toggle {
+    display: none;
+    cursor: pointer;
+}
+
+.bar {
+    display: block;
+    width: 25px;
+    height: 3px;
+    margin: 5px auto;
+    transition: 0.3s;
+    background-color: var(--white);
+}
+
+/* --- HERO SECTION --- */
+.hero {
+    background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.8)), 
+                url('https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&w=1200&q=80') no-repeat center center/cover;
+    height: 55vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 0 20px;
+}
+
+.hero-content h1 {
+    color: var(--white);
+    font-size: 38px;
+    margin-bottom: 12px;
+}
+
+.hero-content p {
+    color: #d1d1d1;
+    font-size: 16px;
+    margin-bottom: 30px;
+}
+
+.search-box {
+    display: flex;
+    max-width: 600px;
+    margin: 0 auto;
+    background: var(--white);
+    padding: 6px;
+    border-radius: 6px;
+}
+
+.search-box input {
+    flex: 1;
+    border: none;
+    padding: 12px;
+    font-size: 15px;
+    outline: none;
+}
+
+.btn-search {
+    background-color: var(--maroon);
+    color: var(--white);
+    border: none;
+    padding: 0 24px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+/* --- STRUKTUR LAYOUT HALAMAN --- */
+.section-container {
+    padding: 50px 8%;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-title h2 {
+    font-size: 28px;
+    margin-bottom: 8px;
+}
+
+/* Properti Grid System */
+.property-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+    gap: 30px;
+}
+
+.property-card {
+    background: var(--white);
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    position: relative;
+    border: 1px solid #eaeaea;
+}
+
+.badge-status {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    background-color: var(--maroon);
+    color: var(--white);
+    padding: 4px 10px;
+    font-size: 11px;
+    font-weight: bold;
+    border-radius: 3px;
+    z-index: 2;
+}
+
+.property-img {
+    height: 200px;
+    background-size: cover;
+    background-position: center;
+}
+
+.property-details {
+    padding: 20px;
+}
+
+.property-details h3 {
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+
+.price {
+    color: var(--maroon);
+    font-size: 19px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.location {
+    font-size: 13px;
+    color: #666;
+    margin-bottom: 15px;
+}
+
+.specs {
+    display: flex;
+    justify-content: space-between;
+    border-top: 1px solid #eee;
+    padding-top: 12px;
+    font-size: 13px;
+    color: #555;
+}
+
+/* --- CARI AGEN STYLE --- */
+.agent-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 30px;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.agent-card {
+    background: var(--white);
+    padding: 30px;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.agent-avatar {
+    font-size: 50px;
+    color: var(--maroon);
+    margin-bottom: 15px;
+}
+
+.agent-spec {
+    font-size: 13px;
+    color: #666;
+    margin: 8px 0 20px 0;
+}
+
+.btn-contact {
+    display: inline-block;
+    background-color: #25d366;
+    color: var(--white);
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+/* --- TITIP JUAL FORM STYLE --- */
+.form-section {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.property-form {
+    background: var(--white);
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 6px;
+}
+
+.form-group input, .form-group select, .form-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid var(--border-color);
+    border-radius: 4px;
+    outline: none;
+    font-size: 14px;
+}
+
+.btn-submit {
+    width: 100%;
+    background-color: var(--maroon);
+    color: var(--white);
+    border: none;
+    padding: 14px;
+    border-radius: 4px;
+    font-weight: 600;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+/* --- FOOTER STYLES --- */
+footer {
+    background-color: var(--black);
+    color: #a0a0a0;
+    padding: 50px 8% 20px 8%;
+    margin-top: 60px;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin-bottom: 30px;
+}
+
+.footer-box {
+    flex: 1;
+    min-width: 250px;
+}
+
+.footer-box h3, .footer-box h4 {
+    color: var(--white);
+    margin-bottom: 15px;
+}
+
+.footer-box p {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.footer-bottom {
+    text-align: center;
+    border-top: 1px solid #252525;
+    padding-top: 20px;
+    font-size: 13px;
+}
+
+/* --- MEDIA QUERIES RESPONSIVE (SMARTPHONE & TABLET) --- */
+@media (max-width: 992px) {
+    .navbar { padding: 18px 5%; }
+    .section-container { padding: 40px 5%; }
+}
+
+@media (max-width: 768px) {
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-menu {
+        position: absolute;
+        top: 70px;
+        left: -100%;
+        flex-direction: column;
+        background-color: var(--dark-grey);
+        width: 100%;
+        padding: 30px 0;
+        gap: 20px;
+        transition: 0.3s;
+        box-shadow: 0 8px 10px rgba(0,0,0,0.3);
+    }
+
+    .nav-menu.active {
+        left: 0;
+    }
+
+    .nav-menu a {
+        width: 80%;
+        text-align: center;
+        padding: 10px 0;
+    }
+
+    .btn-iklan {
+        width: 80% !important;
+    }
+
+    .hero-content h1 { font-size: 26px; }
+    .search-box { flex-direction: column; gap: 8px; background: transparent; padding: 0;}
+    .search-box input { border-radius: 4px; }
+    .btn-search { padding: 12px; border-radius: 4px; }
+
+    .menu-toggle.active .bar:nth-child(2) { opacity: 0; }
+    .menu-toggle.active .bar:nth-child(1) { transform: translateY(8px) rotate(45deg); }
+    .menu-toggle.active .bar:nth-child(3) { transform: translateY(-8px) rotate(-45deg); }
+}
